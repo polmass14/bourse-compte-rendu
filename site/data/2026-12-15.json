@@ -452,23 +452,23 @@
       "symbole": "TSLA",
       "nom": "Tesla",
       "secteur": "Automobile électrique",
-      "cours": 363.55999755859375,
-      "variation": -0.7155,
-      "ouverture": 371.6099853515625,
-      "haut": 371.6099853515625,
-      "bas": 358.9549865722656,
-      "volume": 27153540.0
+      "cours": 366.17999267578125,
+      "variation": 0.9957,
+      "ouverture": 375.69000244140625,
+      "haut": 379.0199890136719,
+      "bas": 365.6499938964844,
+      "volume": 31219600.0
     },
     {
       "symbole": "ONON",
       "nom": "On Holding",
       "secteur": "Équipement sportif",
-      "cours": 28.559999465942383,
-      "variation": 1.0616,
-      "ouverture": 28.0,
-      "haut": 28.825000762939453,
-      "bas": 27.889999389648438,
-      "volume": 5874244.0
+      "cours": 28.260000228881836,
+      "variation": -2.5853,
+      "ouverture": 29.190000534057617,
+      "haut": 29.209999084472656,
+      "bas": 28.024999618530273,
+      "volume": 8106900.0
     },
     {
       "symbole": "WPEA.PA",
@@ -487,78 +487,78 @@
       "symbole": "BTC-EUR",
       "nom": "Bitcoin",
       "secteur": "Cryptomonnaie",
-      "cours": 41354.61,
-      "variation": 0.5282,
-      "ouverture": 41137.33984375,
-      "haut": 42059.19921875,
-      "bas": 39828.9609375,
-      "volume": 7202633728.0
+      "cours": 42078.1,
+      "variation": 1.6136,
+      "ouverture": 41409.8984375,
+      "haut": 42424.671875,
+      "bas": 39831.26953125,
+      "volume": 6444554240.0
     },
     {
       "symbole": "ETH-EUR",
       "nom": "Ethereum",
       "secteur": "Cryptomonnaie",
-      "cours": 1273.24,
-      "variation": -0.6663,
-      "ouverture": 1281.780029296875,
-      "haut": 1315.050048828125,
+      "cours": 1303.22,
+      "variation": 0.9223,
+      "ouverture": 1291.31005859375,
+      "haut": 1314.3299560546875,
       "bas": 1221.0,
-      "volume": 3289402368.0
+      "volume": 2431283200.0
     },
     {
       "symbole": "SOL-EUR",
       "nom": "Solana",
       "secteur": "Cryptomonnaie",
-      "cours": 50.93,
-      "variation": -0.1177,
-      "ouverture": 50.9900016784668,
+      "cours": 51.59,
+      "variation": 0.6438,
+      "ouverture": 51.2599983215332,
       "haut": 52.2400016784668,
       "bas": 49.63999938964844,
-      "volume": 179902208.0
+      "volume": 114978176.0
     },
     {
       "symbole": "XRP-EUR",
       "nom": "XRP",
       "secteur": "Cryptomonnaie",
-      "cours": 0.6875,
-      "variation": -0.1162,
-      "ouverture": 0.6883000135421753,
+      "cours": 0.6938,
+      "variation": 0.5362,
+      "ouverture": 0.6901000142097473,
       "haut": 0.6973999738693237,
       "bas": 0.6700999736785889,
-      "volume": 104778880.0
+      "volume": 97121024.0
     },
     {
       "symbole": "BNB-EUR",
       "nom": "BNB",
       "secteur": "Cryptomonnaie",
-      "cours": 402.568,
-      "variation": 0.5719,
-      "ouverture": 400.27899169921875,
-      "haut": 405.6495056152344,
-      "bas": 389.7262268066406,
-      "volume": 58292032.0
+      "cours": 406.84607,
+      "variation": 1.6467,
+      "ouverture": 400.2552490234375,
+      "haut": 407.74798583984375,
+      "bas": 389.74041748046875,
+      "volume": 40216832.0
     },
     {
       "symbole": "DOGE-EUR",
       "nom": "Dogecoin",
       "secteur": "Cryptomonnaie",
-      "cours": 0.04116,
-      "variation": 0.6111,
-      "ouverture": 0.04091000184416771,
-      "haut": 0.04179000109434128,
+      "cours": 0.04184,
+      "variation": 1.9245,
+      "ouverture": 0.04104999825358391,
+      "haut": 0.04193999990820885,
       "bas": 0.039900001138448715,
-      "volume": 23314080.0
+      "volume": 28179264.0
     },
     {
       "symbole": "ADA-EUR",
       "nom": "Cardano",
       "secteur": "Cryptomonnaie",
-      "cours": 0.11241,
-      "variation": 1.1336,
-      "ouverture": 0.11114999651908875,
-      "haut": 0.11392000317573547,
+      "cours": 0.11369,
+      "variation": 1.4455,
+      "ouverture": 0.1120700016617775,
+      "haut": 0.11405999958515167,
       "bas": 0.10941000282764435,
-      "volume": 28712048.0
+      "volume": 24606416.0
     }
   ]
 }
