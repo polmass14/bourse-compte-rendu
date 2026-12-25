@@ -3,7 +3,7 @@
   "indice": {
     "nom": "CAC 40",
     "cloture": 8355.6796875,
-    "variation": 1.6313
+    "variation": 1.0716
   },
   "actions": [
     {
@@ -15,7 +15,7 @@
       "ouverture": 2.878499984741211,
       "haut": 2.992500066757202,
       "bas": 2.869999885559082,
-      "volume": 12292419.0
+      "volume": 12313345.0
     },
     {
       "symbole": "SU.PA",
@@ -114,7 +114,7 @@
       "ouverture": 72.87999725341797,
       "haut": 73.4800033569336,
       "bas": 72.36000061035156,
-      "volume": 501103.0
+      "volume": 501923.0
     },
     {
       "symbole": "MC.PA",
@@ -125,7 +125,7 @@
       "ouverture": 368.3500061035156,
       "haut": 374.1000061035156,
       "bas": 368.29998779296875,
-      "volume": 394183.0
+      "volume": 394549.0
     },
     {
       "symbole": "GLE.PA",
@@ -134,7 +134,7 @@
       "cours": 69.79000091552734,
       "variation": 1.233,
       "ouverture": 69.69000244140625,
-      "haut": 70.48999786376953,
+      "haut": 70.5,
       "bas": 69.69000244140625,
       "volume": 1479666.0
     },
@@ -180,7 +180,7 @@
       "ouverture": 128.8000030517578,
       "haut": 129.14999389648438,
       "bas": 127.80000305175781,
-      "volume": 218261.0
+      "volume": 220310.0
     },
     {
       "symbole": "AC.PA",
@@ -202,7 +202,7 @@
       "ouverture": 15.6850004196167,
       "haut": 15.774999618530273,
       "bas": 15.645000457763672,
-      "volume": 4016439.0
+      "volume": 4016440.0
     },
     {
       "symbole": "CA.PA",
@@ -246,7 +246,7 @@
       "ouverture": 35.959999084472656,
       "haut": 36.06999969482422,
       "bas": 35.7400016784668,
-      "volume": 929654.0
+      "volume": 934989.0
     },
     {
       "symbole": "EN.PA",
@@ -290,7 +290,7 @@
       "ouverture": 1183.0,
       "haut": 1196.5,
       "bas": 1183.0,
-      "volume": 55394.0
+      "volume": 55401.0
     },
     {
       "symbole": "OR.PA",
@@ -312,7 +312,7 @@
       "ouverture": 158.10000610351562,
       "haut": 159.1999969482422,
       "bas": 156.6999969482422,
-      "volume": 417878.0
+      "volume": 418038.0
     },
     {
       "symbole": "PUB.PA",
@@ -367,7 +367,7 @@
       "ouverture": 66.44000244140625,
       "haut": 66.91999816894531,
       "bas": 66.12000274658203,
-      "volume": 770050.0
+      "volume": 776897.0
     },
     {
       "symbole": "RI.PA",
@@ -378,7 +378,7 @@
       "ouverture": 68.12000274658203,
       "haut": 68.5199966430664,
       "bas": 67.5999984741211,
-      "volume": 351947.0
+      "volume": 352345.0
     },
     {
       "symbole": "AI.PA",
@@ -400,7 +400,7 @@
       "ouverture": 23.3799991607666,
       "haut": 23.639999389648438,
       "bas": 23.309999465942383,
-      "volume": 1065035.0
+      "volume": 1065100.0
     },
     {
       "symbole": "STMPA.PA",
@@ -433,7 +433,7 @@
       "ouverture": 25.280000686645508,
       "haut": 25.579999923706055,
       "bas": 25.280000686645508,
-      "volume": 301302.0
+      "volume": 304276.0
     },
     {
       "symbole": "KER.PA",
@@ -453,22 +453,22 @@
       "nom": "Tesla",
       "secteur": "Automobile électrique",
       "cours": 394.0199890136719,
-      "variation": 0.6334,
-      "ouverture": 391.6199951171875,
-      "haut": 394.9700012207031,
-      "bas": 385.17999267578125,
-      "volume": 20673343.0
+      "variation": 0.4743,
+      "ouverture": 391.6400146484375,
+      "haut": 394.989990234375,
+      "bas": 385.1600036621094,
+      "volume": 20909500.0
     },
     {
       "symbole": "ONON",
       "nom": "On Holding",
       "secteur": "Équipement sportif",
       "cours": 28.15999984741211,
-      "variation": -1.193,
+      "variation": 1.1131,
       "ouverture": 28.05500030517578,
       "haut": 28.190000534057617,
       "bas": 27.68000030517578,
-      "volume": 5931746.0
+      "volume": 5936500.0
     },
     {
       "symbole": "WPEA.PA",
@@ -487,78 +487,78 @@
       "symbole": "BTC-EUR",
       "nom": "Bitcoin",
       "secteur": "Cryptomonnaie",
-      "cours": 43928.47,
-      "variation": -2.0705,
-      "ouverture": 44857.23046875,
-      "haut": 46241.96875,
-      "bas": 43200.0,
-      "volume": 9337190400.0
+      "cours": 46152.49,
+      "variation": 4.7759,
+      "ouverture": 44048.76171875,
+      "haut": 46636.30859375,
+      "bas": 43943.87890625,
+      "volume": 14664544256.0
     },
     {
       "symbole": "ETH-EUR",
       "nom": "Ethereum",
       "secteur": "Cryptomonnaie",
-      "cours": 1419.86,
-      "variation": -1.8878,
-      "ouverture": 1447.1800537109375,
-      "haut": 1479.1700439453125,
-      "bas": 1388.8800048828125,
-      "volume": 3260746752.0
+      "cours": 1460.88,
+      "variation": 2.0702,
+      "ouverture": 1431.25,
+      "haut": 1495.530029296875,
+      "bas": 1425.260009765625,
+      "volume": 4130671616.0
     },
     {
       "symbole": "SOL-EUR",
       "nom": "Solana",
       "secteur": "Cryptomonnaie",
-      "cours": 55.05,
-      "variation": -3.6239,
-      "ouverture": 57.119998931884766,
-      "haut": 58.33000183105469,
-      "bas": 54.27000045776367,
-      "volume": 1087320064.0
+      "cours": 57.22,
+      "variation": 3.5656,
+      "ouverture": 55.25,
+      "haut": 58.029998779296875,
+      "bas": 55.04999923706055,
+      "volume": 556663424.0
     },
     {
       "symbole": "XRP-EUR",
       "nom": "XRP",
       "secteur": "Cryptomonnaie",
-      "cours": 0.7204,
-      "variation": -1.7592,
-      "ouverture": 0.733299970626831,
-      "haut": 0.7476000189781189,
-      "bas": 0.7056000232696533,
-      "volume": 452480640.0
+      "cours": 0.7592,
+      "variation": 4.7895,
+      "ouverture": 0.7245000004768372,
+      "haut": 0.7696999907493591,
+      "bas": 0.7232999801635742,
+      "volume": 1421984000.0
     },
     {
       "symbole": "BNB-EUR",
       "nom": "BNB",
       "secteur": "Cryptomonnaie",
-      "cours": 423.986,
-      "variation": -1.7366,
-      "ouverture": 431.47906494140625,
-      "haut": 438.4107666015625,
-      "bas": 417.7520751953125,
-      "volume": 146463488.0
+      "cours": 432.4713,
+      "variation": 1.9609,
+      "ouverture": 424.15399169921875,
+      "haut": 438.98046875,
+      "bas": 423.2845458984375,
+      "volume": 162661824.0
     },
     {
       "symbole": "DOGE-EUR",
       "nom": "Dogecoin",
       "secteur": "Cryptomonnaie",
-      "cours": 0.0463,
-      "variation": -3.0772,
-      "ouverture": 0.047770000994205475,
-      "haut": 0.04901000112295151,
-      "bas": 0.045180000364780426,
-      "volume": 169316864.0
+      "cours": 0.04669,
+      "variation": 0.3654,
+      "ouverture": 0.04651999846100807,
+      "haut": 0.04803000018000603,
+      "bas": 0.045979999005794525,
+      "volume": 179489920.0
     },
     {
       "symbole": "ADA-EUR",
       "nom": "Cardano",
       "secteur": "Cryptomonnaie",
-      "cours": 0.11836,
-      "variation": -3.2374,
-      "ouverture": 0.12231999635696411,
-      "haut": 0.125,
-      "bas": 0.11612000316381454,
-      "volume": 89342432.0
+      "cours": 0.12183,
+      "variation": 2.1721,
+      "ouverture": 0.11924000084400177,
+      "haut": 0.12536999583244324,
+      "bas": 0.11903999745845795,
+      "volume": 69232176.0
     }
   ]
 }
